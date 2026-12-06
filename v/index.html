@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>التحقق من شهادة — UGC IRAQ</title>
+<meta name="description" content="تأكد إن شهادة دورة صناعة المحتوى صادرة من UGC IRAQ: اكتب رقم الشهادة أو امسح الرمز اللي عليها.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="التحقق من شهادة — UGC IRAQ">
+<meta property="og:description" content="تأكد إن شهادة دورة صناعة المحتوى صادرة من UGC IRAQ.">
+<meta property="og:type" content="website">
+<link rel="icon" href="../icon.png">
+<link rel="canonical" href="https://mhdiksn.github.io/ugc-iraq-app/v/">
+<style>
+@font-face{font-family:Kaff;src:url(https://ugc-sheets-server.onrender.com/f/kaff-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Kaff;src:url(https://ugc-sheets-server.onrender.com/f/kaff-600.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:Kaff;src:url(https://ugc-sheets-server.onrender.com/f/kaff-900.woff2) format('woff2');font-weight:900;font-display:swap}
+@font-face{font-family:Archivo;src:url(https://ugc-sheets-server.onrender.com/f/archivo-var.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{--teal:#16A699;--ink-teal:#0B7268;--ink:#1A1A1A;--ink2:#4D5753;--line:#E3E8E6;--bg:#FFFFFF;--soft:#F3F7F6}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Kaff,Archivo,system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.85;font-size:17px;letter-spacing:0}
+[lang=en]{font-family:Archivo,system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.65}
+a{color:var(--ink-teal);text-underline-offset:3px}a:focus-visible,.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header.top{border-bottom:1px solid var(--line)}header.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:16px}
+header.top a[aria-label]{display:inline-flex;align-items:center;min-height:44px}header.top img{height:26px;width:auto;display:block}nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;font-weight:600;text-decoration:none;color:var(--ink)}
+.hero{background:var(--teal);color:#fff;padding:56px 0 48px}.hero h1{margin:0;font-weight:900;font-size:clamp(34px,7vw,52px);line-height:1.2}
+.hero p{margin:12px 0 0;color:#1A1A1A;font-weight:600;font-size:18px}
+main{padding:36px 0 56px}h2{font-weight:900;font-size:24px;margin:36px 0 6px;line-height:1.4}h3{font-weight:900;font-size:18px;margin:22px 0 2px}
+p{margin:6px 0 0;color:var(--ink2)}main p strong{color:var(--ink)}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:6px 20px 20px;margin-top:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;background:var(--ink);color:#fff;font-weight:900;text-decoration:none;margin:14px 0 0 0}
+.btn.alt{background:#fff;color:var(--ink);border:2px solid var(--ink)}.row{display:flex;gap:12px;flex-wrap:wrap}
+.app{display:flex;gap:18px;align-items:center;margin-top:8px}.app img{width:84px;height:84px;border-radius:20px;border:1px solid var(--line)}
+hr{border:0;border-top:1px solid var(--line);margin:44px 0 0}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--ink2);font-size:15px}
+bdi{font-family:Archivo,system-ui,sans-serif}
+.box{max-width:560px;margin:0 auto}
+.state{position:relative;border:2px solid var(--line);border-radius:20px;padding:30px 22px 8px;margin-bottom:26px;background:#fff;overflow:hidden}
+.state.ok{border-color:var(--teal)}.state.bad{border-color:#C62828}.state.wait{padding-bottom:26px}
+.state.ok:before{content:"";position:absolute;inset:0 0 auto 0;height:8px;background:var(--teal)}
+.state.bad:before{content:"";position:absolute;inset:0 0 auto 0;height:8px;background:#C62828}
+.badge{width:76px;height:76px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:6px auto 14px;background:var(--teal)}
+.state.bad .badge{background:#C62828}.badge svg{width:40px;height:40px}
+.state h2{margin:0;text-align:center;font-size:28px;line-height:1.3}
+.state .en{display:block;text-align:center;font:800 12px Archivo,system-ui,sans-serif;color:var(--ink-teal);margin-top:6px}
+.state.bad .en{color:#C62828}
+.state>p{text-align:center;margin:8px 0 18px}
+.who{text-align:center;margin:18px 0 4px;font-weight:900;font-size:26px;line-height:1.35;color:var(--ink)}
+.who small{display:block;font:600 16px Archivo,system-ui,sans-serif;color:var(--ink2);margin-top:2px}
+dl{margin:18px 0 0;border-top:1px solid var(--line)}dl div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+dl div:last-child{border-bottom:0}dt{color:var(--ink2);white-space:nowrap}dd{margin:0;font-weight:900;text-align:left;color:var(--ink)}dd .num{white-space:nowrap;font-size:16px}
+label{display:block;font-weight:900;font-size:18px}
+form{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+input{flex:1;min-width:210px;min-height:54px;border:2px solid var(--ink);border-radius:12px;padding:0 14px;font:700 18px Archivo,system-ui,sans-serif;direction:ltr;text-align:center;letter-spacing:0;background:#fff;color:var(--ink)}
+input::placeholder{color:#8A9490;font-weight:500}
+input:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+button.btn{border:0;cursor:pointer;font:900 17px Kaff,Archivo,system-ui,sans-serif;margin:0;min-height:54px}
+button.btn:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.spin{width:36px;height:36px;border-radius:50%;border:4px solid var(--line);border-top-color:var(--teal);margin:4px auto 12px;animation:sp .9s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.spin{animation:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a href="../" aria-label="UGC IRAQ"><img src="../logo.png" alt="UGC IRAQ" width="78" height="26"></a>
+<nav aria-label="روابط الصفحة"><a href="../privacy/">الخصوصية</a><a href="../support/">الدعم</a><a href="../v/">الشهادات</a></nav>
+</div></header>
+<section class="hero"><div class="wrap"><h1>التحقق من شهادة</h1><p>شهادات دورة صناعة المحتوى من UGC IRAQ</p></div></section>
+<main><div class="wrap box">
+<div id="out" role="status" aria-live="polite"></div>
+<label for="c">رقم الشهادة</label>
+<form id="f" novalidate><input id="c" name="c" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="UGC-XXXX-XXXX-XXXX" maxlength="24" aria-describedby="hint"><button class="btn" type="submit">تحقّق</button></form>
+<p id="hint" style="margin-top:14px">الرقم مكتوب جوّه بالشهادة، يم «رقم الشهادة». وإذا الشهادة گدامك، امسح الرمز اللي عليها بكاميرا الموبايل وتنفتحلك هالصفحة وحدها.</p>
+<noscript><p><strong>هالصفحة تحتاج JavaScript حتى تتحقق من الشهادة.</strong></p></noscript>
+</div></main>
+<footer><div class="wrap">UGC IRAQ — بغداد، الكرادة، ساحة الواثق · <a href="mailto:info@ugciraq.com"><bdi>info@ugciraq.com</bdi></a> · <a href="https://ugciraq.com"><bdi>ugciraq.com</bdi></a></div></footer>
+<script>
+(function(){
+  var U='https://hpobbnxojaxsxqaesvvx.supabase.co',K='sb_publishable_nULh6IWJmph5MQ69siOSUg_L38_kPMW';
+  var MON=['كانون الثاني','شباط','آذار','نيسان','أيار','حزيران','تموز','آب','أيلول','تشرين الأول','تشرين الثاني','كانون الأول'];
+  var out=document.getElementById('out'),inp=document.getElementById('c');
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+  function clean(c){c=String(c||'').toUpperCase().replace(/[^A-Z0-9]/g,'');if(c.indexOf('UGC')===0)c=c.slice(3);return c.slice(0,12)}
+  function no(c){return 'UGC-'+c.replace(/(.{4})(?=.)/g,'$1-')}
+  var CHECK='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  var CROSS='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+  function show(kind,html){out.innerHTML='<div class="state '+kind+'">'+html+'</div>'}
+  function bad(title,en,text){show('bad','<div class="badge">'+CROSS+'</div><h2>'+title+'</h2><span class="en" lang="en" dir="ltr">'+en+'</span><p>'+text+'</p>')}
+  var seq=0;
+  function run(raw){
+    var c=clean(raw),me=++seq;
+    if(!c){out.innerHTML='';return}
+    inp.value=no(c);
+    if(!/^[A-F0-9]{12}$/.test(c)){bad('الرقم مو صحيح','INVALID NUMBER','رقم الشهادة 12 خانة بعد UGC، حروف وأرقام. تأكد منه وجرّب مرة ثانية.');return}
+    show('wait','<div class="spin"></div><p style="margin:0">نتحقق من الشهادة…</p>');
+    fetch(U+'/rest/v1/rpc/cert_verify9',{method:'POST',headers:{'Content-Type':'application/json','apikey':K,'Authorization':'Bearer '+K},body:JSON.stringify({_code:c})})
+    .then(function(r){if(!r.ok)throw new Error(String(r.status));return r.json()})
+    .then(function(d){
+      if(me!==seq)return;
+      if(d&&d.valid){
+        var t=new Date(Number(d.at)||0),date=t.getDate()+' '+MON[t.getMonth()]+' '+t.getFullYear();
+        show('ok','<div class="badge">'+CHECK+'</div><h2>شهادة حقيقية</h2><span class="en" lang="en" dir="ltr">VERIFIED CERTIFICATE</span>'
+          +'<div class="who">'+esc(d.name)+(d.handle?'<small><bdi>@'+esc(d.handle)+'</bdi></small>':'')+'</div>'
+          +'<dl><div><dt>الدورة</dt><dd>دورة صناعة المحتوى</dd></div>'
+          +'<div><dt>المحتوى</dt><dd><bdi>'+esc(d.lessons)+'</bdi> درس · <bdi>'+esc(d.units)+'</bdi> وحدات</dd></div>'
+          +'<div><dt>تاريخ الإصدار</dt><dd>'+esc(date)+'</dd></div>'
+          +'<div><dt>رقم الشهادة</dt><dd><bdi class="num">'+esc(no(d.code||c))+'</bdi></dd></div>'
+          +'<div><dt>الجهة المانحة</dt><dd><bdi>UGC IRAQ</bdi></dd></div></dl>');
+      }else if(d&&d.ok===false){bad('ما گدرنا نتحقق هسه','TRY AGAIN','صار ضغط عالصفحة. جرّب بعد دقيقة.')}
+      else bad('ما لگينا هالشهادة','NOT FOUND','ماكو شهادة مسجّلة عدنا بهذا الرقم. تأكد من الرقم، أو اطلب من صاحب الشهادة يدزلك صورتها من تطبيقه مرة ثانية.');
+    })
+    .catch(function(){if(me===seq)bad('ما گدرنا نتحقق هسه','TRY AGAIN','النت ضعيف أو صار ضغط. جرّب بعد دقيقة.')});
+  }
+  document.getElementById('f').addEventListener('submit',function(e){
+    e.preventDefault();var c=clean(inp.value);
+    if(!c){inp.focus();return}
+    try{history.replaceState(null,'','?c='+c)}catch(_){}
+    run(inp.value);
+  });
+  var q=null;try{q=new URLSearchParams(location.search).get('c')}catch(_){}
+  if(q)run(q);
+})();
+</script>
+</body>
+</html>
