@@ -59,68 +59,236 @@ button.btn{border:0;cursor:pointer;font:900 17px Kaff,Archivo,system-ui,sans-ser
 button.btn:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
 .spin{width:36px;height:36px;border-radius:50%;border:4px solid var(--line);border-top-color:var(--teal);margin:4px auto 12px;animation:sp .9s linear infinite}
 @keyframes sp{to{transform:rotate(360deg)}}
+.certbox{max-width:900px;margin:0 auto 26px;padding:0 20px}
+.certwrap{position:relative;width:100%;aspect-ratio:1123/794;overflow:hidden;border:1px solid var(--line);border-radius:12px;background:#fff;box-shadow:0 10px 30px rgba(11,42,46,.12);direction:ltr}
+.certwrap .ugc-cert{position:absolute;left:0;top:0;transform-origin:0 0}
+.tools{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:14px}
+.tools .btn{margin:0;min-height:46px;font-size:15px;padding:0 16px}
+.lang{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border:2px solid var(--ink);border-radius:10px;font:800 14px Archivo,Kaff,system-ui,sans-serif;color:var(--ink);text-decoration:none;background:#fff;cursor:pointer}
+.lang:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+html[lang=en] body{font-family:Archivo,system-ui,-apple-system,'Segoe UI',sans-serif}
+html[lang=en] dd{text-align:right}
+.ugc-cert{position:relative;width:1123px;height:794px;background:#fff;color:#1A1A1A;font-family:Kaff,system-ui,sans-serif;overflow:hidden;letter-spacing:0;line-height:1.3;text-align:center}
+.ugc-cert *{box-sizing:border-box;margin:0;padding:0}
+.ugc-cert .band{position:absolute;left:0;right:0;height:16px;background:#16A699}.ugc-cert .band.t{top:0}.ugc-cert .band.b{bottom:0}
+.ugc-cert .fr{position:absolute;inset:36px 30px;border:3px solid #16A699}.ugc-cert .fr2{position:absolute;inset:44px 38px;border:1px solid rgba(26,26,26,.3)}
+.ugc-cert .dm{position:absolute;width:18px;height:18px;background:#16A699;transform:rotate(45deg)}
+.ugc-cert .wm{position:absolute;left:50%;top:50%;width:760px;transform:translate(-50%,-50%) rotate(-12deg);opacity:.045}
+.ugc-cert .in{position:absolute;inset:60px 70px 56px;display:flex;flex-direction:column;align-items:center}
+.ugc-cert .logo{height:50px}.ugc-cert .wmk{font-weight:900;font-size:34px;color:#16A699;direction:ltr}
+.ugc-cert .kick{font-weight:900;font-size:13px;color:#0E8579;letter-spacing:4px;margin-top:10px;direction:ltr}
+.ugc-cert h1{font-weight:900;font-size:70px;line-height:1.25}.ugc-cert.en h1{font-size:54px;margin:8px 0 4px}
+.ugc-cert .rule{display:flex;align-items:center;gap:10px;margin-top:2px}.ugc-cert .rule i{width:90px;height:1.5px;background:#16A699}.ugc-cert .rule b{width:9px;height:9px;background:#16A699;transform:rotate(45deg)}
+.ugc-cert .sm{font-weight:700;font-size:20px;color:#5C6763;margin-top:22px}
+.ugc-cert .name{font-weight:900;font-size:60px;line-height:1.3;max-width:900px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-bottom:1.5px solid rgba(26,26,26,.25);padding:0 46px 2px}
+.ugc-cert .hd{font-size:16px;color:#5C6763;margin-top:4px;direction:ltr}
+.ugc-cert .course{font-weight:900;font-size:44px;color:#0E8579;line-height:1.3}
+.ugc-cert .ln{font-weight:700;font-size:20px}.ugc-cert .tp{font-size:15px;color:#5C6763;margin-top:4px}
+.ugc-cert .sp{flex:1}
+.ugc-cert .bot{align-self:stretch;display:flex;align-items:flex-end;justify-content:space-between;padding:0 26px}
+.ugc-cert .col{width:210px;display:flex;flex-direction:column;align-items:center}
+.ugc-cert .sig{height:52px;display:flex;align-items:flex-end;justify-content:center}.ugc-cert .sig img{max-height:52px;max-width:150px;filter:brightness(0)}
+.ugc-cert .sl{align-self:stretch;height:1.5px;background:#1A1A1A;margin:0 20px}
+.ugc-cert .sn{font-weight:900;font-size:17px;margin-top:5px}.ugc-cert .sr{font-size:13px;color:#5C6763}
+.ugc-cert .seal{width:92px;height:92px;border-radius:50%;border:7px dotted #16A699;display:flex;align-items:center;justify-content:center}
+.ugc-cert .seal div{width:100%;height:100%;border-radius:50%;background:#16A699;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:inset 0 0 0 3px #16A699,inset 0 0 0 4.5px rgba(255,255,255,.85)}
+.ugc-cert .seal b{font-weight:900;font-size:17px;direction:ltr;line-height:1}.ugc-cert .seal span{font-weight:900;font-size:9.5px;margin-top:3px}
+.ugc-cert .qr{width:74px;height:74px;border:1px solid rgba(26,26,26,.25);padding:3px;background:#fff}.ugc-cert .qr img{width:100%;height:100%;display:block;image-rendering:pixelated}
+.ugc-cert .qc{font-weight:700;font-size:11.5px;color:#5C6763;margin-top:5px}
+.ugc-cert .ft{align-self:stretch;display:flex;justify-content:space-between;border-top:1px solid rgba(26,26,26,.18);margin:12px 26px 0;padding-top:8px;font-size:13.5px;color:#5C6763}
+.ugc-cert .ft bdi,.ugc-cert bdi{direction:ltr;unicode-bidi:isolate}
 @media (prefers-reduced-motion:reduce){.spin{animation:none}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
 <a href="../" aria-label="UGC IRAQ"><img src="../logo.png" alt="UGC IRAQ" width="78" height="26"></a>
-<nav aria-label="روابط الصفحة"><a href="../privacy/">الخصوصية</a><a href="../support/">الدعم</a><a href="../v/">الشهادات</a></nav>
+<nav aria-label="روابط الصفحة"><a href="../privacy/" data-t="navP">الخصوصية</a><a href="../support/" data-t="navS">الدعم</a><button type="button" class="lang" id="lang" aria-label="Switch language">English</button></nav>
 </div></header>
-<section class="hero"><div class="wrap"><h1>التحقق من شهادة</h1><p>شهادات دورة صناعة المحتوى من UGC IRAQ</p></div></section>
-<main><div class="wrap box">
-<div id="out" role="status" aria-live="polite"></div>
-<label for="c">رقم الشهادة</label>
-<form id="f" novalidate><input id="c" name="c" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="UGC-XXXX-XXXX-XXXX" maxlength="24" aria-describedby="hint"><button class="btn" type="submit">تحقّق</button></form>
-<p id="hint" style="margin-top:14px">الرقم مكتوب جوّه بالشهادة، يم «رقم الشهادة». وإذا الشهادة گدامك، امسح الرمز اللي عليها بكاميرا الموبايل وتنفتحلك هالصفحة وحدها.</p>
+<section class="hero"><div class="wrap"><h1 data-t="h1">التحقق من شهادة</h1><p data-t="sub">شهادات دورة صناعة المحتوى من UGC IRAQ</p></div></section>
+<main>
+<div class="wrap box"><div id="out" role="status" aria-live="polite"></div></div>
+<div class="certbox" id="certbox" hidden>
+<div class="certwrap" id="certwrap" role="img" aria-label="صورة الشهادة"></div>
+<div class="tools"><button type="button" class="btn alt" id="print" data-t="print">اطبعها أو احفظها PDF</button></div>
+</div>
+<div class="wrap box">
+<label for="c" data-t="label">رقم الشهادة</label>
+<form id="f" novalidate><input id="c" name="c" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="UGC-XXXX-XXXX-XXXX" maxlength="24" aria-describedby="hint"><button class="btn" type="submit" data-t="go">تحقّق</button></form>
+<p id="hint" style="margin-top:14px" data-t="hint">الرقم مكتوب جوّه بالشهادة، يم «رقم الشهادة». وإذا الشهادة گدامك، امسح الرمز اللي عليها بكاميرا الموبايل وتنفتحلك هالصفحة وحدها.</p>
 <noscript><p><strong>هالصفحة تحتاج JavaScript حتى تتحقق من الشهادة.</strong></p></noscript>
 </div></main>
-<footer><div class="wrap">UGC IRAQ — بغداد، الكرادة، ساحة الواثق · <a href="mailto:info@ugciraq.com"><bdi>info@ugciraq.com</bdi></a> · <a href="https://ugciraq.com"><bdi>ugciraq.com</bdi></a></div></footer>
+<footer><div class="wrap">UGC IRAQ — <span data-t="addr">بغداد، الكرادة، ساحة الواثق</span> · <a href="mailto:info@ugciraq.com"><bdi>info@ugciraq.com</bdi></a> · <a href="https://ugciraq.com"><bdi>ugciraq.com</bdi></a></div></footer>
+<script src="./qrcode.js"></script>
 <script>
 (function(){
   var U='https://hpobbnxojaxsxqaesvvx.supabase.co',K='sb_publishable_nULh6IWJmph5MQ69siOSUg_L38_kPMW';
-  var MON=['كانون الثاني','شباط','آذار','نيسان','أيار','حزيران','تموز','آب','أيلول','تشرين الأول','تشرين الثاني','كانون الأول'];
-  var out=document.getElementById('out'),inp=document.getElementById('c');
-  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+// نصوص الشهادة (عربي/إنگليزي) + نسخة الطباعة A4 بالعرض. ملف بدون أي استيراد:
+// التطبيق يستعمله لملف الـPDF، وصفحة التحقق عالويب تستعمل نفس الكود حتى تطلع نفس الشهادة.
+const CERT_TXT = {
+  ar: {
+    dir: 'rtl', kicker: 'CERTIFICATE OF COMPLETION', title: 'شهادة إتمام', to: 'تُمنح هذه الشهادة إلى', forr: 'تقديراً لإتمام', course: 'دورة صناعة المحتوى',
+    line: (l, u) => 'بجميع دروسها الـ' + l + ' ووحداتها الـ' + u + '، بنجاح', topics: 'الهوك · الخوارزميات · السكربت · التصوير والمونتاج · الكتابة · الاحتراف',
+    signer: 'مهدي ناصر', role: 'مؤسس UGC IRAQ', seal: 'شهادة معتمدة', scan: 'امسح الرمز للتحقق', date: 'تاريخ الإصدار', no: 'رقم الشهادة', slogan: 'حيث ترسخ العلامات',
+    mon: ['كانون الثاني', 'شباط', 'آذار', 'نيسان', 'أيار', 'حزيران', 'تموز', 'آب', 'أيلول', 'تشرين الأول', 'تشرين الثاني', 'كانون الأول'],
+  },
+  en: {
+    dir: 'ltr', kicker: 'UGC IRAQ · CONTENT COURSE', title: 'Certificate of Completion', to: 'This certificate is awarded to', forr: 'in recognition of completing', course: 'The Content Creation Course',
+    line: (l, u) => 'all ' + l + ' lessons across ' + u + ' units, successfully', topics: 'Hooks · Algorithms · Scripting · Filming & Editing · Writing · Professionalism',
+    signer: 'Mahdi Naser', role: 'Founder, UGC IRAQ', seal: 'CERTIFIED', scan: 'Scan to verify', date: 'Issue date', no: 'Certificate No.', slogan: 'WHERE BRANDS ARE MADE.',
+    mon: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+  },
+};
+const certNo = (code) => (code ? 'UGC-' + String(code).replace(/(.{4})(?=.)/g, '$1-') : '');
+const certDate = (ms, lang) => { const d = ms ? new Date(Number(ms)) : new Date(), t = CERT_TXT[lang === 'en' ? 'en' : 'ar']; return d.getDate() + ' ' + t.mon[d.getMonth()] + ' ' + d.getFullYear(); };
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+// ستايل الشهادة: كله تحت .ugc-cert حتى ما يتضارب ويا ستايل أي صفحة تنحط بيها
+function certCss(font) {
+  const f = font || 'system-ui';
+  return `.ugc-cert{position:relative;width:1123px;height:794px;background:#fff;color:#1A1A1A;font-family:${f},system-ui,sans-serif;overflow:hidden;letter-spacing:0;line-height:1.3;text-align:center}
+.ugc-cert *{box-sizing:border-box;margin:0;padding:0}
+.ugc-cert .band{position:absolute;left:0;right:0;height:16px;background:#16A699}.ugc-cert .band.t{top:0}.ugc-cert .band.b{bottom:0}
+.ugc-cert .fr{position:absolute;inset:36px 30px;border:3px solid #16A699}.ugc-cert .fr2{position:absolute;inset:44px 38px;border:1px solid rgba(26,26,26,.3)}
+.ugc-cert .dm{position:absolute;width:18px;height:18px;background:#16A699;transform:rotate(45deg)}
+.ugc-cert .wm{position:absolute;left:50%;top:50%;width:760px;transform:translate(-50%,-50%) rotate(-12deg);opacity:.045}
+.ugc-cert .in{position:absolute;inset:60px 70px 56px;display:flex;flex-direction:column;align-items:center}
+.ugc-cert .logo{height:50px}.ugc-cert .wmk{font-weight:900;font-size:34px;color:#16A699;direction:ltr}
+.ugc-cert .kick{font-weight:900;font-size:13px;color:#0E8579;letter-spacing:4px;margin-top:10px;direction:ltr}
+.ugc-cert h1{font-weight:900;font-size:70px;line-height:1.25}.ugc-cert.en h1{font-size:54px;margin:8px 0 4px}
+.ugc-cert .rule{display:flex;align-items:center;gap:10px;margin-top:2px}.ugc-cert .rule i{width:90px;height:1.5px;background:#16A699}.ugc-cert .rule b{width:9px;height:9px;background:#16A699;transform:rotate(45deg)}
+.ugc-cert .sm{font-weight:700;font-size:20px;color:#5C6763;margin-top:22px}
+.ugc-cert .name{font-weight:900;font-size:60px;line-height:1.3;max-width:900px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-bottom:1.5px solid rgba(26,26,26,.25);padding:0 46px 2px}
+.ugc-cert .hd{font-size:16px;color:#5C6763;margin-top:4px;direction:ltr}
+.ugc-cert .course{font-weight:900;font-size:44px;color:#0E8579;line-height:1.3}
+.ugc-cert .ln{font-weight:700;font-size:20px}.ugc-cert .tp{font-size:15px;color:#5C6763;margin-top:4px}
+.ugc-cert .sp{flex:1}
+.ugc-cert .bot{align-self:stretch;display:flex;align-items:flex-end;justify-content:space-between;padding:0 26px}
+.ugc-cert .col{width:210px;display:flex;flex-direction:column;align-items:center}
+.ugc-cert .sig{height:52px;display:flex;align-items:flex-end;justify-content:center}.ugc-cert .sig img{max-height:52px;max-width:150px;filter:brightness(0)}
+.ugc-cert .sl{align-self:stretch;height:1.5px;background:#1A1A1A;margin:0 20px}
+.ugc-cert .sn{font-weight:900;font-size:17px;margin-top:5px}.ugc-cert .sr{font-size:13px;color:#5C6763}
+.ugc-cert .seal{width:92px;height:92px;border-radius:50%;border:7px dotted #16A699;display:flex;align-items:center;justify-content:center}
+.ugc-cert .seal div{width:100%;height:100%;border-radius:50%;background:#16A699;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:inset 0 0 0 3px #16A699,inset 0 0 0 4.5px rgba(255,255,255,.85)}
+.ugc-cert .seal b{font-weight:900;font-size:17px;direction:ltr;line-height:1}.ugc-cert .seal span{font-weight:900;font-size:9.5px;margin-top:3px}
+.ugc-cert .qr{width:74px;height:74px;border:1px solid rgba(26,26,26,.25);padding:3px;background:#fff}.ugc-cert .qr img{width:100%;height:100%;display:block;image-rendering:pixelated}
+.ugc-cert .qc{font-weight:700;font-size:11.5px;color:#5C6763;margin-top:5px}
+.ugc-cert .ft{align-self:stretch;display:flex;justify-content:space-between;border-top:1px solid rgba(26,26,26,.18);margin:12px 26px 0;padding-top:8px;font-size:13.5px;color:#5C6763}
+.ugc-cert .ft bdi,.ugc-cert bdi{direction:ltr;unicode-bidi:isolate}`;
+}
+
+// جسم الشهادة: o = { lang, name, handle, lessons, units, at, code, sig, logo, qr, role, signer }
+function certBody(o) {
+  const lang = o.lang === 'en' ? 'en' : 'ar', t = CERT_TXT[lang];
+  const dm = (st) => `<span class="dm" style="${st}"></span>`;
+  return `<div class="ugc-cert ${lang}" dir="${t.dir}" lang="${lang}">
+<span class="band t"></span><span class="band b"></span><span class="fr"></span><span class="fr2"></span>
+${dm('left:21px;top:27px')}${dm('right:21px;top:27px')}${dm('left:21px;bottom:27px')}${dm('right:21px;bottom:27px')}
+${o.logo ? `<img class="wm" src="${o.logo}" alt="">` : ''}
+<div class="in">
+${o.logo ? `<img class="logo" src="${o.logo}" alt="UGC IRAQ">` : '<span class="wmk">UGC IRAQ</span>'}
+<div class="kick">${esc(t.kicker)}</div>
+<h1>${esc(t.title)}</h1>
+<div class="rule"><i></i><b></b><i></i></div>
+<div class="sm">${esc(t.to)}</div>
+<div class="name">${esc(o.name)}</div>
+${o.handle ? `<div class="hd">@${esc(o.handle)}</div>` : ''}
+<div class="sm">${esc(t.forr)}</div>
+<div class="course">${esc(t.course)}</div>
+<div class="ln">${esc(t.line(o.lessons, o.units))}</div>
+<div class="tp">${esc(t.topics)}</div>
+<div class="sp"></div>
+<div class="bot">
+<div class="col"><div class="sig">${o.sig ? `<img src="${esc(o.sig)}" alt="">` : ''}</div><span class="sl"></span><div class="sn">${esc(lang === 'en' ? t.signer : (o.signer || t.signer))}</div><div class="sr">${esc(lang === 'en' ? t.role : (o.role || t.role))}</div></div>
+<div class="seal"><div><b>UGC</b><span>${esc(t.seal)}</span></div></div>
+<div class="col">${o.qr ? `<div class="qr"><img src="${o.qr}" alt=""></div><div class="qc">${esc(t.scan)}</div>` : ''}</div>
+</div>
+<div class="ft"><span>${esc(t.date)}: ${esc(certDate(o.at, lang))}</span><span>${esc(t.no)}: <bdi>${esc(certNo(o.code))}</bdi></span></div>
+</div></div>`;
+}
+
+
+  var TX={
+   ar:{title:'التحقق من شهادة — UGC IRAQ',h1:'التحقق من شهادة',sub:'شهادات دورة صناعة المحتوى من UGC IRAQ',navP:'الخصوصية',navS:'الدعم',label:'رقم الشهادة',go:'تحقّق',print:'اطبعها أو احفظها PDF',addr:'بغداد، الكرادة، ساحة الواثق',
+     hint:'الرقم مكتوب جوّه بالشهادة، يم «رقم الشهادة». وإذا الشهادة گدامك، امسح الرمز اللي عليها بكاميرا الموبايل وتنفتحلك هالصفحة وحدها.',
+     ok:'شهادة حقيقية',okEn:'VERIFIED CERTIFICATE',okP:'هالشهادة صادرة من UGC IRAQ ومسجّلة عدنا.',course:'الدورة',courseV:'دورة صناعة المحتوى',content:'المحتوى',contentV:function(l,u){return '<bdi>'+l+'</bdi> درس · <bdi>'+u+'</bdi> وحدات'},date:'تاريخ الإصدار',no:'رقم الشهادة',by:'الجهة المانحة',
+     badFmt:['الرقم مو صحيح','INVALID NUMBER','رقم الشهادة 12 خانة بعد UGC، حروف وأرقام. تأكد منه وجرّب مرة ثانية.'],busy:['ما گدرنا نتحقق هسه','TRY AGAIN','صار ضغط عالصفحة. جرّب بعد دقيقة.'],
+     none:['ما لگينا هالشهادة','NOT FOUND','ماكو شهادة مسجّلة عدنا بهذا الرقم. تأكد من الرقم، أو اطلب من صاحب الشهادة يدزلك صورتها من تطبيقه مرة ثانية.'],net:['ما گدرنا نتحقق هسه','TRY AGAIN','النت ضعيف أو صار ضغط. جرّب بعد دقيقة.'],wait:'نتحقق من الشهادة…',other:'English'},
+   en:{title:'Certificate verification — UGC IRAQ',h1:'Certificate verification',sub:'UGC IRAQ Content Creation Course certificates',navP:'Privacy',navS:'Support',label:'Certificate number',go:'Verify',print:'Print or save as PDF',addr:'Baghdad, Karada, Al-Wathiq Square',
+     hint:'The number is printed on the certificate next to "Certificate No.". If you have the certificate in front of you, scan its code with your phone camera and this page opens by itself.',
+     ok:'Verified certificate',okEn:'ISSUED BY UGC IRAQ',okP:'This certificate was issued by UGC IRAQ and is on our records.',course:'Course',courseV:'The Content Creation Course',content:'Content',contentV:function(l,u){return l+' lessons · '+u+' units'},date:'Issue date',no:'Certificate No.',by:'Issued by',
+     badFmt:['That number is not valid','INVALID NUMBER','A certificate number is 12 letters and digits after UGC. Check it and try again.'],busy:['We could not verify right now','TRY AGAIN','The page is busy. Try again in a minute.'],
+     none:['Certificate not found','NOT FOUND','No certificate is registered under this number. Check the number, or ask the holder to send it again from their app.'],net:['We could not verify right now','TRY AGAIN','The connection is weak or the page is busy. Try again in a minute.'],wait:'Verifying the certificate…',other:'عربي'}
+  };
+  var qs=new URLSearchParams(location.search),lang=qs.get('l')==='en'?'en':'ar',last=null;
+  var out=document.getElementById('out'),inp=document.getElementById('c'),box=document.getElementById('certbox'),wrap=document.getElementById('certwrap');
+  function tx(){return TX[lang]}
   function clean(c){c=String(c||'').toUpperCase().replace(/[^A-Z0-9]/g,'');if(c.indexOf('UGC')===0)c=c.slice(3);return c.slice(0,12)}
-  function no(c){return 'UGC-'+c.replace(/(.{4})(?=.)/g,'$1-')}
   var CHECK='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
   var CROSS='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>';
   function show(kind,html){out.innerHTML='<div class="state '+kind+'">'+html+'</div>'}
-  function bad(title,en,text){show('bad','<div class="badge">'+CROSS+'</div><h2>'+title+'</h2><span class="en" lang="en" dir="ltr">'+en+'</span><p>'+text+'</p>')}
+  function bad(a){box.hidden=true;show('bad','<div class="badge">'+CROSS+'</div><h2>'+a[0]+'</h2><span class="en" lang="en" dir="ltr">'+a[1]+'</span><p>'+a[2]+'</p>')}
+  function chrome(){
+    var t=tx();document.documentElement.lang=lang;document.documentElement.dir=lang==='en'?'ltr':'rtl';document.title=t.title;
+    [].forEach.call(document.querySelectorAll('[data-t]'),function(e){var k=e.getAttribute('data-t');if(t[k])e.textContent=t[k]});
+    document.getElementById('lang').textContent=t.other;
+  }
+  function fit(){var c=wrap.firstElementChild;if(c)c.style.transform='scale('+(wrap.clientWidth/1123)+')'}
+  function certData(d){
+    var url=location.origin+location.pathname+'?c='+d.code+(lang==='en'?'&l=en':''),qr=null;
+    try{var q=qrcode(0,'M');q.addData(url);q.make();qr=q.createDataURL(10,20)}catch(e){}
+    return {lang:lang,name:d.name,handle:d.handle,lessons:d.lessons,units:d.units,at:d.at,code:d.code,sig:d.sig,logo:new URL('../logo.png',location.href).href,qr:qr};
+  }
+  function valid(d){
+    var t=tx();last=d;
+    show('ok','<div class="badge">'+CHECK+'</div><h2>'+t.ok+'</h2><span class="en" lang="en" dir="ltr">'+t.okEn+'</span><p>'+t.okP+'</p>'
+      +'<div class="who">'+esc(d.name)+(d.handle?'<small><bdi>@'+esc(d.handle)+'</bdi></small>':'')+'</div>'
+      +'<dl><div><dt>'+t.course+'</dt><dd>'+t.courseV+'</dd></div>'
+      +'<div><dt>'+t.content+'</dt><dd>'+t.contentV(esc(d.lessons),esc(d.units))+'</dd></div>'
+      +'<div><dt>'+t.date+'</dt><dd>'+esc(certDate(d.at,lang))+'</dd></div>'
+      +'<div><dt>'+t.no+'</dt><dd><bdi class="num">'+esc(certNo(d.code))+'</bdi></dd></div>'
+      +'<div><dt>'+t.by+'</dt><dd><bdi>UGC IRAQ</bdi></dd></div></dl>');
+    wrap.innerHTML=certBody(certData(d));wrap.setAttribute('aria-label',(lang==='en'?'Certificate of ':'شهادة ')+d.name);box.hidden=false;fit();
+  }
   var seq=0;
   function run(raw){
-    var c=clean(raw),me=++seq;
-    if(!c){out.innerHTML='';return}
-    inp.value=no(c);
-    if(!/^[A-F0-9]{12}$/.test(c)){bad('الرقم مو صحيح','INVALID NUMBER','رقم الشهادة 12 خانة بعد UGC، حروف وأرقام. تأكد منه وجرّب مرة ثانية.');return}
-    show('wait','<div class="spin"></div><p style="margin:0">نتحقق من الشهادة…</p>');
+    var c=clean(raw),me=++seq,t=tx();
+    if(!c){out.innerHTML='';box.hidden=true;return}
+    inp.value=certNo(c);
+    if(!/^[A-F0-9]{12}$/.test(c)){bad(t.badFmt);return}
+    box.hidden=true;show('wait','<div class="spin"></div><p style="margin:0">'+t.wait+'</p>');
     fetch(U+'/rest/v1/rpc/cert_verify9',{method:'POST',headers:{'Content-Type':'application/json','apikey':K,'Authorization':'Bearer '+K},body:JSON.stringify({_code:c})})
     .then(function(r){if(!r.ok)throw new Error(String(r.status));return r.json()})
     .then(function(d){
       if(me!==seq)return;
-      if(d&&d.valid){
-        var t=new Date(Number(d.at)||0),date=t.getDate()+' '+MON[t.getMonth()]+' '+t.getFullYear();
-        show('ok','<div class="badge">'+CHECK+'</div><h2>شهادة حقيقية</h2><span class="en" lang="en" dir="ltr">VERIFIED CERTIFICATE</span>'
-          +'<div class="who">'+esc(d.name)+(d.handle?'<small><bdi>@'+esc(d.handle)+'</bdi></small>':'')+'</div>'
-          +'<dl><div><dt>الدورة</dt><dd>دورة صناعة المحتوى</dd></div>'
-          +'<div><dt>المحتوى</dt><dd><bdi>'+esc(d.lessons)+'</bdi> درس · <bdi>'+esc(d.units)+'</bdi> وحدات</dd></div>'
-          +'<div><dt>تاريخ الإصدار</dt><dd>'+esc(date)+'</dd></div>'
-          +'<div><dt>رقم الشهادة</dt><dd><bdi class="num">'+esc(no(d.code||c))+'</bdi></dd></div>'
-          +'<div><dt>الجهة المانحة</dt><dd><bdi>UGC IRAQ</bdi></dd></div></dl>');
-      }else if(d&&d.ok===false){bad('ما گدرنا نتحقق هسه','TRY AGAIN','صار ضغط عالصفحة. جرّب بعد دقيقة.')}
-      else bad('ما لگينا هالشهادة','NOT FOUND','ماكو شهادة مسجّلة عدنا بهذا الرقم. تأكد من الرقم، أو اطلب من صاحب الشهادة يدزلك صورتها من تطبيقه مرة ثانية.');
+      if(d&&d.valid){d.code=d.code||c;valid(d)}
+      else if(d&&d.ok===false)bad(tx().busy);
+      else bad(tx().none);
     })
-    .catch(function(){if(me===seq)bad('ما گدرنا نتحقق هسه','TRY AGAIN','النت ضعيف أو صار ضغط. جرّب بعد دقيقة.')});
+    .catch(function(){if(me===seq)bad(tx().net)});
   }
+  function setUrl(c){try{history.replaceState(null,'','?c='+c+(lang==='en'?'&l=en':''))}catch(_){}}
   document.getElementById('f').addEventListener('submit',function(e){
     e.preventDefault();var c=clean(inp.value);
     if(!c){inp.focus();return}
-    try{history.replaceState(null,'','?c='+c)}catch(_){}
-    run(inp.value);
+    setUrl(c);run(inp.value);
   });
-  var q=null;try{q=new URLSearchParams(location.search).get('c')}catch(_){}
-  if(q)run(q);
+  document.getElementById('lang').addEventListener('click',function(){
+    lang=lang==='en'?'ar':'en';chrome();var c=clean(inp.value);
+    try{history.replaceState(null,'',c?'?c='+c+(lang==='en'?'&l=en':''):(lang==='en'?'?l=en':location.pathname))}catch(_){}
+    if(last)valid(last);else if(c)run(c);
+  });
+  document.getElementById('print').addEventListener('click',function(){
+    if(!last)return;var w=window.open('','_blank');if(!w)return;
+    var o=certData(last),face='@font-face{font-family:Kaff;src:url(https://ugc-sheets-server.onrender.com/f/kaff-400.woff2) format("woff2");font-weight:400}@font-face{font-family:Kaff;src:url(https://ugc-sheets-server.onrender.com/f/kaff-600.woff2) format("woff2");font-weight:600 700}@font-face{font-family:Kaff;src:url(https://ugc-sheets-server.onrender.com/f/kaff-900.woff2) format("woff2");font-weight:900}';
+    w.document.write('<!doctype html><html lang="'+lang+'"><head><meta charset="utf-8"><title>'+esc(certNo(last.code))+'</title><style>'+face+'@page{size:A4 landscape;margin:0}html,body{margin:0;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}'+certCss('Kaff')+'</style></head><body>'+certBody(o)+'</body></html>');
+    w.document.close();
+    var go=function(){try{w.focus();w.print()}catch(_){}};
+    if(w.document.fonts&&w.document.fonts.ready)w.document.fonts.ready.then(function(){setTimeout(go,400)});else setTimeout(go,900);
+  });
+  window.addEventListener('resize',fit);
+  chrome();
+  var q=qs.get('c');if(q)run(q);
 })();
 </script>
 </body>
