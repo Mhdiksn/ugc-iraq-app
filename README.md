@@ -1,2 +1,10 @@
-# ugc-iraq-app
-UGC IRAQ app pages: privacy policy, support and certficate verification
+# UGC IRAQ — app pages
+
+Public pages for the UGC IRAQ creators app:
+
+- `/` — about the app
+- `/privacy/` — privacy policy
+- `/support/` — support
+- `/v/` — certificate verification (`/v/?c=CODE`)
+
+Live: https://mhdiksn.github.io/ugc-iraq-app/
