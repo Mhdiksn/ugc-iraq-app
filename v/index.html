@@ -78,6 +78,7 @@ html[lang=en] dd{text-align:right}
 .ugc-cert .sm{font-weight:400;font-size:19px;color:#6B7672}
 .ugc-cert .to{margin-top:34px}
 .ugc-cert .name{font-weight:900;font-size:66px;line-height:1.35;max-width:920px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:4px}
+.ugc-cert .nsub{font-weight:400;font-size:19px;color:#5C6763;margin-top:-2px}.ugc-cert .nsub.la{letter-spacing:3px;direction:ltr}
 .ugc-cert .hd{font-weight:400;font-size:18px;color:#8C9692;direction:ltr;margin-top:2px}
 .ugc-cert .for{margin-top:26px}
 .ugc-cert .course{font-weight:700;font-size:36px;color:#0E8579;line-height:1.35;margin-top:2px}
@@ -85,14 +86,19 @@ html[lang=en] dd{text-align:right}
 .ugc-cert .sp{flex:1}
 .ugc-cert .hr{align-self:stretch;height:1px;background:rgba(26,26,26,.12)}
 .ugc-cert .bot{align-self:stretch;display:flex;align-items:flex-end;justify-content:space-between;margin-top:18px}
-.ugc-cert .sg{display:flex;flex-direction:column;align-items:flex-start;text-align:start}
-.ugc-cert .sig{height:48px;display:flex;align-items:flex-end}.ugc-cert .sig img{max-height:48px;max-width:150px;filter:brightness(0)}
-.ugc-cert .sn{font-weight:700;font-size:18px;margin-top:6px}.ugc-cert .sr{font-weight:400;font-size:14px;color:#6B7672;margin-top:1px}
+.ugc-cert .sg{display:inline-flex;flex-direction:column;align-items:flex-start;text-align:start}
+.ugc-cert .sig{width:0;min-width:100%;position:relative;overflow:hidden}.ugc-cert .sig img{display:block;width:100%;height:auto;filter:brightness(0)}
+.ugc-cert .sig.bx{height:0}.ugc-cert .sig.bx img{position:absolute;max-width:none}
+.ugc-cert .sn{font-weight:700;font-size:27px;margin-top:6px;white-space:nowrap}.ugc-cert.en .sn{font-size:23px;margin-top:8px}.ugc-cert .sr{font-weight:400;font-size:14px;color:#6B7672;margin-top:1px;white-space:nowrap}
 .ugc-cert .qq{display:flex;flex-direction:column;align-items:flex-end}
 .ugc-cert .qr{width:84px;height:84px;border:1px solid rgba(26,26,26,.14);border-radius:10px;padding:6px;background:#fff}.ugc-cert .qr img{width:100%;height:100%;display:block;image-rendering:pixelated}
 .ugc-cert .qc{font-weight:400;font-size:12px;color:#8C9692;margin-top:6px}
 .ugc-cert .ft{align-self:stretch;display:flex;justify-content:space-between;margin-top:16px;font-weight:400;font-size:13px;color:#8C9692}
 .ugc-cert .ft bdi,.ugc-cert bdi{direction:ltr;unicode-bidi:isolate}
+.ugc-cert.dark{background:#0F2529;color:#fff}.ugc-cert.dark .sm,.ugc-cert.dark .ln{color:rgba(255,255,255,.70)}
+.ugc-cert.dark .nsub{color:rgba(255,255,255,.70)}.ugc-cert.dark .hd,.ugc-cert.dark .sr,.ugc-cert.dark .qc,.ugc-cert.dark .ft{color:rgba(255,255,255,.55)}
+.ugc-cert.dark .course{color:#53EBB4}.ugc-cert.dark .hr{background:rgba(255,255,255,.14)}.ugc-cert.dark .wmk{color:#fff}
+.ugc-cert.dark .sig img{filter:brightness(0) invert(1)}.ugc-cert.dark .qr{border-color:transparent}
 @media (prefers-reduced-motion:reduce){.spin{animation:none}}
 </style>
 </head>
@@ -153,6 +159,7 @@ function certCss(font) {
 .ugc-cert .sm{font-weight:400;font-size:19px;color:#6B7672}
 .ugc-cert .to{margin-top:34px}
 .ugc-cert .name{font-weight:900;font-size:66px;line-height:1.35;max-width:920px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:4px}
+.ugc-cert .nsub{font-weight:400;font-size:19px;color:#5C6763;margin-top:-2px}.ugc-cert .nsub.la{letter-spacing:3px;direction:ltr}
 .ugc-cert .hd{font-weight:400;font-size:18px;color:#8C9692;direction:ltr;margin-top:2px}
 .ugc-cert .for{margin-top:26px}
 .ugc-cert .course{font-weight:700;font-size:36px;color:#0E8579;line-height:1.35;margin-top:2px}
@@ -160,30 +167,50 @@ function certCss(font) {
 .ugc-cert .sp{flex:1}
 .ugc-cert .hr{align-self:stretch;height:1px;background:rgba(26,26,26,.12)}
 .ugc-cert .bot{align-self:stretch;display:flex;align-items:flex-end;justify-content:space-between;margin-top:18px}
-.ugc-cert .sg{display:flex;flex-direction:column;align-items:flex-start;text-align:start}
-.ugc-cert .sig{height:48px;display:flex;align-items:flex-end}.ugc-cert .sig img{max-height:48px;max-width:150px;filter:brightness(0)}
-.ugc-cert .sn{font-weight:700;font-size:18px;margin-top:6px}.ugc-cert .sr{font-weight:400;font-size:14px;color:#6B7672;margin-top:1px}
+.ugc-cert .sg{display:inline-flex;flex-direction:column;align-items:flex-start;text-align:start}
+.ugc-cert .sig{width:0;min-width:100%;position:relative;overflow:hidden}.ugc-cert .sig img{display:block;width:100%;height:auto;filter:brightness(0)}
+.ugc-cert .sig.bx{height:0}.ugc-cert .sig.bx img{position:absolute;max-width:none}
+.ugc-cert .sn{font-weight:700;font-size:27px;margin-top:6px;white-space:nowrap}.ugc-cert.en .sn{font-size:23px;margin-top:8px}.ugc-cert .sr{font-weight:400;font-size:14px;color:#6B7672;margin-top:1px;white-space:nowrap}
 .ugc-cert .qq{display:flex;flex-direction:column;align-items:flex-end}
 .ugc-cert .qr{width:84px;height:84px;border:1px solid rgba(26,26,26,.14);border-radius:10px;padding:6px;background:#fff}.ugc-cert .qr img{width:100%;height:100%;display:block;image-rendering:pixelated}
 .ugc-cert .qc{font-weight:400;font-size:12px;color:#8C9692;margin-top:6px}
 .ugc-cert .ft{align-self:stretch;display:flex;justify-content:space-between;margin-top:16px;font-weight:400;font-size:13px;color:#8C9692}
-.ugc-cert .ft bdi,.ugc-cert bdi{direction:ltr;unicode-bidi:isolate}`;
+.ugc-cert .ft bdi,.ugc-cert bdi{direction:ltr;unicode-bidi:isolate}
+.ugc-cert.dark{background:#0F2529;color:#fff}.ugc-cert.dark .sm,.ugc-cert.dark .ln{color:rgba(255,255,255,.70)}
+.ugc-cert.dark .nsub{color:rgba(255,255,255,.70)}.ugc-cert.dark .hd,.ugc-cert.dark .sr,.ugc-cert.dark .qc,.ugc-cert.dark .ft{color:rgba(255,255,255,.55)}
+.ugc-cert.dark .course{color:#53EBB4}.ugc-cert.dark .hr{background:rgba(255,255,255,.14)}.ugc-cert.dark .wmk{color:#fff}
+.ugc-cert.dark .sig img{filter:brightness(0) invert(1)}.ugc-cert.dark .qr{border-color:transparent}`;
 }
 
+// اسم مكتوب بلغتين («مهدي ناصر - MAHDI NASER»): لغة الشهادة تطلع كبيرة والثانية سطر صغير جواها (نفس شاشة التطبيق)
+const splitNm = (name, en) => {
+  const full = String(name || '').replace(/\s+/g, ' ').trim(), parts = full.split(/\s*[-–—|/]\s*/).filter(Boolean);
+  if (parts.length === 2) {
+    const ar = parts.find((x) => /[\u0600-\u06FF]/.test(x) && !/[A-Za-z]/.test(x)), la = parts.find((x) => /[A-Za-z]/.test(x) && !/[\u0600-\u06FF]/.test(x));
+    if (ar && la) return en ? { main: la, sub: ar } : { main: ar, sub: la };
+  }
+  return { main: full, sub: '' };
+};
 // الاسم الطويل يصغر بدل ما ينقص
 const nameSize = (n) => { const l = String(n || '').trim().length; return l <= 18 ? 66 : l <= 26 ? 54 : l <= 36 ? 42 : 34; };
 // جسم الشهادة: o = { lang, name, handle, lessons, units, at, code, sig, logo, qr, role, signer }
 function certBody(o) {
   const lang = o.lang === 'en' ? 'en' : 'ar', t = CERT_TXT[lang];
   const count = lang === 'en' ? esc(o.lessons) + ' lessons &nbsp;·&nbsp; ' + esc(o.units) + ' units' : esc(o.lessons) + ' ' + esc(t.lessonsL) + ' &nbsp;·&nbsp; ' + esc(o.units) + ' ' + esc(t.unitsL);
-  return `<div class="ugc-cert ${lang}" dir="${t.dir}" lang="${lang}">
+  // التوقيع بعرض اسم الموقّع: إذا السيرفر رجّع حدود الحبر (sigBox) نقص الفراغ الشفاف اللي حوله
+  const nm = splitNm(o.name, lang === 'en');
+  const b = o.sigBox && o.sigBox.iw > 0 && o.sigBox.ih > 0 && o.sigBox.w > 0 ? o.sigBox : null, pc = (x) => (Math.round(x * 10000) / 100) + '%';
+  const sig = !o.sig ? '' : b
+    ? `<div class="sig bx" style="padding-top:${pc(b.ih / b.iw)}"><img src="${esc(o.sig)}" alt="" style="width:${pc(b.w / b.iw)};left:-${pc(b.l / b.iw)};top:-${pc(b.t / b.ih)}"></div>`
+    : `<div class="sig"><img src="${esc(o.sig)}" alt=""></div>`;
+  return `<div class="ugc-cert ${lang}${o.dark ? ' dark' : ''}" dir="${t.dir}" lang="${lang}">
 <span class="bar"></span>
 <div class="in">
 ${o.logo ? `<img class="logo" src="${o.logo}" alt="UGC IRAQ">` : '<span class="wmk">UGC IRAQ</span>'}
 <h1>${esc(t.title)}</h1>
 <span class="rule"></span>
 <div class="sm to">${esc(t.to)}</div>
-<div class="name" style="font-size:${nameSize(o.name)}px">${esc(o.name)}</div>
+<div class="name" style="font-size:${nameSize(nm.main)}px">${esc(nm.main)}</div>${nm.sub ? `<div class="nsub${/[A-Za-z]/.test(nm.sub) ? ' la' : ''}">${esc(/[A-Za-z]/.test(nm.sub) ? nm.sub.toUpperCase() : nm.sub)}</div>` : ''}
 ${o.handle ? `<div class="hd">@${esc(o.handle)}</div>` : ''}
 <div class="sm for">${esc(t.forr)}</div>
 <div class="course">${esc(t.course)}</div>
@@ -191,7 +218,7 @@ ${o.handle ? `<div class="hd">@${esc(o.handle)}</div>` : ''}
 <div class="sp"></div>
 <span class="hr"></span>
 <div class="bot">
-<div class="sg"><div class="sig">${o.sig ? `<img src="${esc(o.sig)}" alt="">` : ''}</div><div class="sn">${esc(lang === 'en' ? t.signer : (o.signer || t.signer))}</div><div class="sr">${esc(lang === 'en' ? t.role : (o.role || t.role))}</div></div>
+<div class="sg">${sig}<div class="sn">${esc(lang === 'en' ? t.signer : (o.signer || t.signer))}</div><div class="sr">${esc(lang === 'en' ? t.role : (o.role || t.role))}</div></div>
 ${o.qr ? `<div class="qq"><div class="qr"><img src="${o.qr}" alt=""></div><div class="qc">${esc(t.scan)}</div></div>` : ''}
 </div>
 <div class="ft"><span>${esc(certDate(o.at, lang))}</span><span><bdi>${esc(certNo(o.code))}</bdi></span></div>
@@ -228,7 +255,7 @@ ${o.qr ? `<div class="qq"><div class="qr"><img src="${o.qr}" alt=""></div><div c
   function certData(d){
     var url=location.origin+location.pathname+'?c='+d.code+(lang==='en'?'&l=en':''),qr=null;
     try{var q=qrcode(0,'M');q.addData(url);q.make();qr=q.createDataURL(10,20)}catch(e){}
-    return {lang:lang,name:d.name,handle:d.handle,lessons:d.lessons,units:d.units,at:d.at,code:d.code,sig:d.sig,logo:new URL('../logo.png',location.href).href,qr:qr};
+    return {lang:lang,name:d.name,handle:d.handle,lessons:d.lessons,units:d.units,at:d.at,code:d.code,sig:d.sig,sigBox:d.sigBox,signer:d.signer,role:d.role,logo:new URL('../logo.png',location.href).href,qr:qr};
   }
   function valid(d){
     var t=tx();last=d;
